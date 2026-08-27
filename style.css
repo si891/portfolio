@@ -1,0 +1,15 @@
+/* html
+body{
+    background-color: black; 
+} */
+
+#parent{
+    height: 50px;
+    width: 50px;
+    color: black;
+}
+#child{
+    height: 50px;
+    width: 50px;
+    color:red;
+}
