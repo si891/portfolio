@@ -1,26 +1,256 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Developer</title>
+
+    <meta name="description" content="My personal developer portfolio showcasing my skills and projects.">
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <!-- <h1>hello bhaiya this is for you. <br> i love you too much. </h1>
-  <script>
-    for( i = 0 ; i < 10 ; i ++ ) {
-      document.write("yoo guys this is my work from that i learn in HTML <br>")
-    }
-  </script> -->
-<div class="parent">
-  <div class="child1" id="child"></div>
-  <div class="child2" id="child"></div>
-  <div class="child3" id="child"></div>
-</div>
+
+    <!-- Particle Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">Port<span>folio.</span></a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="themeBtn" class="theme-btn" aria-label="Toggle theme">☀</button>
+            <button id="menuBtn" class="menu-btn" aria-label="Open navigation">☰</button>
+        </div>
+    </nav>
 
 
+    <!-- Hero -->
+    <header class="hero section" id="home">
 
-  <script src="script.js"></script>
+        <div class="hero-content reveal">
+
+            <div class="availability">
+                <span class="online-dot"></span>
+                Welcome to my portfolio
+            </div>
+
+            <p class="intro">HELLO, I'M</p>
+
+            <h1>siddhant <span class="gradient-text">thakur</span></h1>
+
+            <h2>
+                I'm a <span id="typing">Web Developer</span><span class="cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+                I love creating beautiful websites, learning programming
+                and building creative digital projects.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">Explore Projects ↗</a>
+                <a href="#contact" class="secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="social-text">
+                Learning • Creating • Improving
+            </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+            <div class="profile-circle">
+                <div class="profile-inner">
+                    <span class="code-icon">&lt;/&gt;</span>
+                    <h3>BUILD.</h3>
+                    <h3>CREATE.</h3>
+                    <h3 class="gradient-text">REPEAT.</h3>
+                </div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-down">SCROLL TO EXPLORE ↓</a>
+
+    </header>
+
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+
+        <div class="section-heading reveal">
+            <p class="section-label">GET TO KNOW ME</p>
+            <h2>About <span class="gradient-text">Me</span></h2>
+        </div>
+
+        <div class="about-card glass reveal">
+
+            <div class="about-icon">👨‍💻</div>
+
+            <div>
+                <h3>I'm a passionate learner and developer.</h3>
+
+                <p>
+                    I enjoy learning HTML, CSS, JavaScript and Python.
+                    I like experimenting with new ideas and turning
+                    them into working projects.
+
+                    My goal is to keep improving my programming skills
+                    and create amazing things with technology.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+
+        <div class="section-heading reveal">
+            <p class="section-label">WHAT I AM LEARNING</p>
+            <h2>My <span class="gradient-text">Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+
+            <div class="skill-card glass reveal">
+                <div class="skill-icon">🌐</div>
+                <h3>HTML</h3>
+                <p>Building website structures.</p>
+                <span class="skill-tag">Learning</span>
+            </div>
+
+            <div class="skill-card glass reveal">
+                <div class="skill-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>Designing beautiful websites.</p>
+                <span class="skill-tag">Learning</span>
+            </div>
+
+            <div class="skill-card glass reveal">
+                <div class="skill-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Creating interactive experiences.</p>
+                <span class="skill-tag">Learning</span>
+            </div>
+
+            <div class="skill-card glass reveal">
+                <div class="skill-icon">🐍</div>
+                <h3>Python</h3>
+                <p>Building programs and applications.</p>
+                <span class="skill-tag">Learning</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+
+        <div class="section-heading reveal">
+            <p class="section-label">MY CREATIONS</p>
+            <h2>My <span class="gradient-text">Projects</span></h2>
+            <p class="section-subtitle">
+                Some things I have built while learning programming.
+            </p>
+        </div>
+
+        <div class="projects-grid">
+
+            <article class="project-card glass reveal">
+                <div class="project-number">01</div>
+                <div class="project-emoji">🧮</div>
+
+                <h3>Calculator</h3>
+
+                <p>
+                    A calculator application that performs
+                    addition, subtraction, multiplication and division.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="#" class="project-link">View Project ↗</a>
+            </article>
+
+
+            <article class="project-card glass reveal">
+                <div class="project-number">02</div>
+                <div class="project-emoji">🏆</div>
+
+                <h3>KBC Quiz Game</h3>
+
+                <p>
+                    An interactive multiple-choice quiz game
+                    inspired by Kaun Banega Crorepati.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Programming</span>
+                    <span>Logic</span>
+                </div>
+
+                <a href="#" class="project-link">View Project ↗</a>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+
+        <div class="contact-card glass reveal">
+
+            <p class="section-label">LET'S CONNECT</p>
+
+            <h2>Have an idea?</h2>
+
+            <h2 class="gradient-text">Let's build something!</h2>
+
+            <p>
+                Interested in my projects or want to connect?
+                I'd love to hear from you.
+            </p>
+
+            <a href="mailto:your-email@example.com" class="primary-btn">
+                Send Me an Email ↗
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© <span id="year"></span> Siddhant Thakur. Made with 💙</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+
+    <script src="script.js"></script>
+
 </body>
 </html>
